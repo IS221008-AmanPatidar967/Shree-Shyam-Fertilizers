@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Home -->
+  <url>
+    <loc>https://shreeshyamfertilizers.shop/</loc>
+  </url>
+
+  <!-- About -->
+  <url>
+    <loc>https://shreeshyamfertilizers.shop/about</loc>
+  </url>
+
+  <!-- Products -->
+  <url>
+    <loc>https://shreeshyamfertilizers.shop/products</loc>
+  </url>
+
+  <!-- Seeds -->
+  <url>
+    <loc>https://shreeshyamfertilizers.shop/seeds</loc>
+  </url>
+
+  <!-- Fertilizers -->
+  <url>
+    <loc>https://shreeshyamfertilizers.shop/fertilizers</loc>
+  </url>
+
+  <!-- Pesticides / Kitnashak -->
+  <url>
+    <loc>https://shreeshyamfertilizers.shop/kitnashak</loc>
+  </url>
+
+  <!-- Crop Solutions -->
+  <url>
+    <loc>https://shreeshyamfertilizers.shop/crop-solutions</loc>
+  </url>
+
+  <!-- Product -->
+  <url>
+    <loc>https://shreeshyamfertilizers.shop/product</loc>
+  </url>
+
+  <!-- Contact -->
+  <url>
+    <loc>https://shreeshyamfertilizers.shop/contact</loc>
+  </url>
+
+</urlset>
